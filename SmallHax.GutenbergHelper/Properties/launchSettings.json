@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "SmallHax.GutenbergHelper": {
+      "commandName": "Project",
+      "commandLineArgs": "--url https://www.gutenberg.org/ebooks/author/35316 --language en --format EPUB3 --extension epub --min-delay 0 --max-delay 30"
+    }
+  }
+}

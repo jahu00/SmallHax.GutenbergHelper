@@ -416,3 +416,5 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+SmallHax.GutenbergHelper.Tests/Content/author.html
+SmallHax.GutenbergHelper.Tests/Content/book.html
